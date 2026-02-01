@@ -1,0 +1,166 @@
+/* -------------------- OBJETOS OOCSS el slider me habia quedado gigantezco -------------------- */
+
+/* 1. Tarjeta genérica */
+.object-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,.1);
+  background: #fff;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+.object-card:hover {
+  transform: translateY(-5px);
+}
+
+/* 2. Imagen dentro de la tarjeta */
+.object-card__img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* 3. Contenido de la tarjeta */
+.object-card__body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1; /* para que los botones queden al fondo */
+}
+
+/* -------------------- BOTONES -------------------- */
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+  transition: opacity 0.2s ease;
+}
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg,#7c2d12,#d97706);
+  color: #fff;
+}
+
+.btn-success {
+  background: #16a34a;
+  color: #fff;
+}
+
+.btn-danger {
+  background:#dc2626;
+  color:#fff;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* -------------------- NAVBAR -------------------- */
+.navbar {
+  background:#3b1f2b;
+  box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+/* -------------------- FOOTER -------------------- */
+footer {
+  background:#3b1f2b;
+  color:#fff;
+  padding:2rem 0;
+  text-align:center;
+}
+
+/* -------------------- UTILIDADES -------------------- */
+.text-center { text-align: center; }
+.mb-0 { margin-bottom: 0; }
+.mt-2 { margin-top: 0.5rem; }
+.gap-1 { gap: 0.25rem; }
+.gap-2 { gap: 0.5rem; }
+.fw-bold { font-weight: bold; }
+
+/* -------------------- TABLA OBJETO -------------------- */
+.object-table { width:100%; border-collapse: collapse; }
+.object-table th, .object-table td { padding:.75rem; text-align:center; }
+.object-table th { background:#1f2937; color:#fff; }
+.object-table tbody tr:nth-child(even) { background:#f3f4f6; }
+
+/* -------------------- FORMULARIO OBJETO -------------------- */
+.object-form {
+  background:#fff;
+  border-radius:1.5rem;
+  box-shadow:0 20px 40px rgba(0,0,0,.15);
+  padding:2rem;
+}
+.object-form .form-control { border-radius:.75rem; }
+
+/* -------------------- SLIDER HERO -------------------- */
+#heroSlider .carousel-item img {
+  max-height: 520px;  /* altura máxima */
+  object-fit: cover;  /* recorte proporcional */
+  width: 100%;
+}
+#heroSlider .carousel-caption {
+  background: rgba(0,0,0,0.5);
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+}
+
+/* -------------------- BACKGROUND GENERAL -------------------- */
+body { 
+  font-family:"Inter", system-ui, sans-serif;
+  background: linear-gradient(135deg,#f5f0e8,#fdf2f8);
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+/* -------------------- SLIDER HERO RESPONSIVE -------------------- */
+#heroSlider .carousel-item img {
+  max-height: 520px;  /* altura en desktop */
+  object-fit: cover;
+  width: 100%;
+}
+
+@media (max-width: 992px) {
+  /* Tablets y pantallas medianas */
+  #heroSlider .carousel-item img {
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Móviles grandes y pequeños */
+  #heroSlider .carousel-item img {
+    max-height: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  /* Móviles muy pequeños */
+  #heroSlider .carousel-item img {
+    max-height: 220px;
+  }
+
+  #heroSlider .carousel-caption {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+  }
+
+  #heroSlider .carousel-caption h2 {
+    font-size: 1.2rem;
+  }
+
+  #heroSlider .carousel-caption .btn {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+  }
+}
+

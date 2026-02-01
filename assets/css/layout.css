@@ -1,0 +1,53 @@
+/* -------------------- NAVBAR -------------------- */
+.l-navbar {
+  background: #3b1f2b;
+  box-shadow: 0 10px 30px rgba(0,0,0,.2);
+}
+
+/* -------------------- FOOTER -------------------- */
+.l-footer {
+  background: #3b1f2b;
+  color: #fff;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+/* -------------------- SLIDER HERO -------------------- */
+#heroSlider .carousel-item img {
+  max-height: 520px;
+  object-fit: cover;
+  width: 100%;
+}
+
+#heroSlider .carousel-caption {
+  background: rgba(0,0,0,0.5);
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+}
+
+/* -------------------- SLIDER HERO RESPONSIVE -------------------- */
+@media (max-width: 992px) {
+  #heroSlider .carousel-item img { max-height: 400px; }
+}
+
+@media (max-width: 768px) {
+  #heroSlider .carousel-item img { max-height: 300px; }
+}
+
+@media (max-width: 576px) {
+  #heroSlider .carousel-item img { max-height: 220px; }
+
+  #heroSlider .carousel-caption {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+  }
+
+  #heroSlider .carousel-caption h2 {
+    font-size: 1.2rem;
+  }
+
+  #heroSlider .carousel-caption .btn {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+  }
+}

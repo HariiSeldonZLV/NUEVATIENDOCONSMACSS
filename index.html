@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MJ Escritora | Tienda Oficial</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- CSS SMACSS -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="l-navbar navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">MJ Escritora</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menuNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        <li class="nav-item"><a class="nav-link" href="biografia.html">Biografía</a></li>
+      </ul>
+      <a href="carro.html" class="m-btn m-btn-primary">Mi Carro</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SLIDER -->
+<div id="heroSlider" class="carousel slide" data-bs-ride="carousel">
+
+  <!-- Indicadores -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0" class="active" aria-current="true"></button>
+    <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="2"></button>
+    <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="3"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="assets/img/imagen1.jpg" class="d-block w-100 m-object-card__img" alt="Candelaria">
+      <div class="carousel-caption m-object-card__body">
+        <h2 class="fw-bold">Candelaria</h2>
+        <button class="m-btn m-btn-success m-btn-block" onclick="agregarCarrito(1,'Candelaria',7900)">🛒 Agregar</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="assets/img/imagen2.jpg" class="d-block w-100 m-object-card__img" alt="El Testigo">
+      <div class="carousel-caption m-object-card__body">
+        <h2 class="fw-bold">El Testigo</h2>
+        <button class="m-btn m-btn-success m-btn-block" onclick="agregarCarrito(2,'El Testigo',7500)">🛒 Agregar</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="assets/img/imagen3.jpg" class="d-block w-100 m-object-card__img" alt="La Batalla de Bellalis">
+      <div class="carousel-caption m-object-card__body">
+        <h2 class="fw-bold">La Batalla de Bellalis</h2>
+        <button class="m-btn m-btn-success m-btn-block" onclick="agregarCarrito(3,'La Batalla de Bellalis',6900)">🛒 Agregar</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="assets/img/imagen4.jpg" class="d-block w-100 m-object-card__img" alt="Matergonia">
+      <div class="carousel-caption m-object-card__body">
+        <h2 class="fw-bold">Matergonia</h2>
+        <button class="m-btn m-btn-success m-btn-block" onclick="agregarCarrito(4,'Matergonia',8200)">🛒 Agregar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Flechas -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+    <span class="visually-hidden">Anterior</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+    <span class="visually-hidden">Siguiente</span>
+  </button>
+</div>
+
+<!-- LIBROS DESTACADOS -->
+<section class="container my-5">
+  <h2 class="text-center fw-bold mb-4">Libros Destacados</h2>
+  <div class="row g-4 justify-content-center">
+
+    <!-- Candelaria -->
+    <div class="col-md-4 col-lg-3">
+      <div class="m-object-card">
+        <img src="assets/img/imagen1.jpg" class="m-object-card__img" alt="Candelaria">
+        <div class="m-object-card__body">
+          <h5 class="fw-bold">Candelaria</h5>
+          <p>Novela histórica</p>
+          <p class="fw-bold">$7.900</p>
+          <button class="m-btn m-btn-success m-btn-block" onclick="agregarCarrito(1,'Candelaria',7900)">🛒 Agregar</button>
+          <a href="https://www.amazon.com.mx/Candelaria-María-Jose-Espinoza-ebook/dp/B09WW489FM?ref_=ast_author_dp&th=1&psc=1" target="_blank" class="m-btn m-btn-primary m-btn-block mt-2">Amazon</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- El Testigo -->
+    <div class="col-md-4 col-lg-3">
+      <div class="m-object-card">
+        <img src="assets/img/imagen2.jpg" class="m-object-card__img" alt="El Testigo">
+        <div class="m-object-card__body">
+          <h5 class="fw-bold">El Testigo</h5>
+          <p>Misterio y suspenso</p>
+          <p class="fw-bold">$7.500</p>
+          <button class="m-btn m-btn-success m-btn-block" onclick="agregarCarrito(2,'El Testigo',7500)">🛒 Agregar</button>
+          <a href="https://www.amazon.com.mx/El-Testigo-colección-Cuentos-Infames/dp/B0F1KMB9MR?ref_=ast_author_dp&th=1&psc=1" target="_blank" class="m-btn m-btn-primary m-btn-block mt-2">Amazon</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- La Batalla de Bellalis -->
+    <div class="col-md-4 col-lg-3">
+      <div class="m-object-card">
+        <img src="assets/img/imagen3.jpg" class="m-object-card__img" alt="La Batalla de Bellalis">
+        <div class="m-object-card__body">
+          <h5 class="fw-bold">La Batalla de Bellalis</h5>
+          <p>Aventura juvenil</p>
+          <p class="fw-bold">$6.900</p>
+          <button class="m-btn m-btn-success m-btn-block" onclick="agregarCarrito(3,'La Batalla de Bellalis',6900)">🛒 Agregar</button>
+          <a href="https://www.amazon.com.mx/Batalla-Bellalis-Spanish-Maria-Espinoza/dp/B0BM898VW9?ref_=ast_author_dp&th=1&psc=1" target="_blank" class="m-btn m-btn-primary m-btn-block mt-2">Amazon</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Matergonia -->
+    <div class="col-md-4 col-lg-3">
+      <div class="m-object-card">
+        <img src="assets/img/imagen4.jpg" class="m-object-card__img" alt="Matergonia">
+        <div class="m-object-card__body">
+          <h5 class="fw-bold">Matergonia</h5>
+          <p>Ciencia ficción</p>
+          <p class="fw-bold">$8.200</p>
+          <button class="m-btn m-btn-success m-btn-block" onclick="agregarCarrito(4,'Matergonia',8200)">🛒 Agregar</button>
+          <a href="https://www.amazon.com.mx/Matergonia-María-José-Espinoza-ebook/dp/B0C1V1RYMR/ref=sr_1_1" target="_blank" class="m-btn m-btn-primary m-btn-block mt-2">Amazon</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="l-footer">
+  <p>&copy; 2024 MJ Escritora · Editado por Denis Salinas Morales</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/carrito.js"></script>
+</body>
+</html>
+

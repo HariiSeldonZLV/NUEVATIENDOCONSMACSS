@@ -1,0 +1,34 @@
+/* -------------------- BASE GLOBAL -------------------- */
+body { 
+  font-family: "Inter", system-ui, sans-serif;
+  background: linear-gradient(135deg,#f5f0e8,#fdf2f8);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Reset / Normalización básica */
+h1, h2, h3, h4, h5, h6, p, ul, ol {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Utilidades*/
+.text-center { text-align: center; }
+.mb-0 { margin-bottom: 0; }
+.mt-2 { margin-top: 0.5rem; }
+.gap-1 { gap: 0.25rem; }
+.gap-2 { gap: 0.5rem; }
+.fw-bold { font-weight: bold; }
+/* me cae mal GITHUB*/

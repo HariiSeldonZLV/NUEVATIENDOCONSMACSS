@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos | MJ Escritora</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- CSS OOCSS -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">MJ Escritora</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menuNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link active" href="productos.html">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        <li class="nav-item"><a class="nav-link" href="biografia.html">Biografía</a></li>
+      </ul>
+      <a href="carro.html" class="btn btn-primary">Mi Carro</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header class="py-5 text-center">
+  <div class="container">
+    <h1 class="fw-bold">Todos mis libros</h1>
+    <p class="lead">Compra directamente desde esta tienda o vía Amazon</p>
+  </div>
+</header>
+
+<!-- PRODUCTOS -->
+<section class="container mb-5">
+  <div class="row g-4 justify-content-center">
+
+    <!-- Tarjeta genérica -->
+    <div class="col-md-4 col-lg-3">
+      <div class="object-card">
+        <img src="assets/img/imagen1.jpg" class="object-card__img" alt="Candelaria">
+        <div class="object-card__body">
+          <h5 class="fw-bold">Candelaria</h5>
+          <p>Novela histórica</p>
+          <p class="fw-bold">$7.900</p>
+          <button class="btn btn-success btn-block" onclick="agregarCarrito(1,'Candelaria',7900)">🛒 Agregar</button>
+          <a href="https://www.amazon.com.mx/Candelaria-María-Jose-Espinoza-ebook/dp/B09WW489FM?ref_=ast_author_dp&th=1&psc=1" target="_blank" class="btn btn-primary btn-block mt-2">Amazon</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-lg-3">
+      <div class="object-card">
+        <img src="assets/img/imagen2.jpg" class="object-card__img" alt="El Testigo">
+        <div class="object-card__body">
+          <h5 class="fw-bold">El Testigo</h5>
+          <p>Misterio y suspenso</p>
+          <p class="fw-bold">$7.500</p>
+          <button class="btn btn-success btn-block" onclick="agregarCarrito(2,'El Testigo',7500)">🛒 Agregar</button>
+          <a href="https://www.amazon.com.mx/El-Testigo-colección-Cuentos-Infames/dp/B0F1KMB9MR?ref_=ast_author_dp&th=1&psc=1" target="_blank" class="btn btn-primary btn-block mt-2">Amazon</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-lg-3">
+      <div class="object-card">
+        <img src="assets/img/imagen3.jpg" class="object-card__img" alt="La Batalla de Bellalis">
+        <div class="object-card__body">
+          <h5 class="fw-bold">La Batalla de Bellalis</h5>
+          <p>Aventura juvenil</p>
+          <p class="fw-bold">$6.900</p>
+          <button class="btn btn-success btn-block" onclick="agregarCarrito(3,'La Batalla de Bellalis',6900)">🛒 Agregar</button>
+          <a href="https://www.amazon.com.mx/Batalla-Bellalis-Spanish-Maria-Espinoza/dp/B0BM898VW9?ref_=ast_author_dp&th=1&psc=1" target="_blank" class="btn btn-primary btn-block mt-2">Amazon</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-lg-3">
+      <div class="object-card">
+        <img src="assets/img/imagen4.jpg" class="object-card__img" alt="Matergonia">
+        <div class="object-card__body">
+          <h5 class="fw-bold">Matergonia</h5>
+          <p>Ciencia ficción</p>
+          <p class="fw-bold">$8.200</p>
+          <button class="btn btn-success btn-block" onclick="agregarCarrito(4,'Matergonia',8200)">🛒 Agregar</button>
+          <a href="https://www.amazon.com.mx/Matergonia-María-José-Espinoza-ebook/dp/B0C1V1RYMR/ref=sr_1_1" target="_blank" class="btn btn-primary btn-block mt-2">Amazon</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-lg-3">
+      <div class="object-card">
+        <img src="assets/img/imagen5.jpg" class="object-card__img" alt="Memorias de una profesora rural">
+        <div class="object-card__body">
+          <h5 class="fw-bold">Memorias de una profesora rural</h5>
+          <p>Relatos autobiográficos</p>
+          <p class="fw-bold">$7.200</p>
+          <button class="btn btn-success btn-block" onclick="agregarCarrito(5,'Memorias de una profesora rural',7200)">🛒 Agregar</button>
+          <a href="https://www.amazon.com.mx/Memorias-Profesora-Rural-María-Espinoza/dp/B0FWQNSMQJ?ref_=ast_author_dp&th=1&psc=1" target="_blank" class="btn btn-primary btn-block mt-2">Amazon</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2024 MJ Escritora · Editado por Denis Salinas Morales</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/carrito.js"></script>
+</body>
+</html>
+

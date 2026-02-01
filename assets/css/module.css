@@ -1,0 +1,122 @@
+/* -------------------- TARJETA GENÉRICA -------------------- */
+.m-object-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,.1);
+  background: #fff;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+.m-object-card:hover {
+  transform: translateY(-5px);
+}
+
+.m-object-card__img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.m-object-card__body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+/* -------------------- BOTONES -------------------- */
+.m-btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+  transition: opacity 0.2s ease;
+}
+
+.m-btn:hover { opacity: 0.85; }
+
+.m-btn-primary {
+  background: linear-gradient(135deg,#7c2d12,#d97706);
+  color: #fff;
+}
+
+.m-btn-success {
+  background: #16a34a;
+  color: #fff;
+}
+
+.m-btn-danger {
+  background: #dc2626;
+  color: #fff;
+}
+
+.m-btn-block {
+  width: 100%;
+}
+
+/* -------------------- TABLA -------------------- */
+.m-object-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.m-object-table th,
+.m-object-table td {
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.m-object-table th {
+  background: #1f2937;
+  color: #fff;
+}
+
+.m-object-table tbody tr:nth-child(even) {
+  background: #f3f4f6;
+}
+
+/* -------------------- FORMULARIO -------------------- */
+.m-object-form {
+  background: #fff;
+  border-radius: 1.5rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,.15);
+  padding: 2rem;
+}
+
+.m-object-form .form-control {
+  border-radius: 0.75rem;
+}
+/* -------------------- HERO SLIDER -------------------- */
+/* -------------------- NO TENGO MEJORES IMAGENES PARA EL SLIDER -------------------- */
+#heroSlider .carousel-inner img {
+  height: 60vh;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 1rem;
+}
+
+#heroSlider .carousel-caption {
+  bottom: 20%;
+  background: rgba(0,0,0,0.4);
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+}
+
+/* Ajustes responsive */
+@media (max-width: 992px) {
+  #heroSlider .carousel-inner img {
+    height: 50vh;
+  }
+  #heroSlider .carousel-caption {
+    font-size: 0.9rem;
+    padding: 0.8rem 1rem;
+  }
+}
+
+@media (max-width: 576px) {

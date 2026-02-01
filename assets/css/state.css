@@ -1,0 +1,4 @@
+/* -------------------- ESTADOS DINÁMICOS, AUN NO LOS ENTIENDO NI LOS INCORPORÉ-------------------- */
+.is-active { display: block; }
+.is-hidden { display: none; }
+.is-disabled { opacity: 0.5; pointer-events: none; }

@@ -1,0 +1,11 @@
+/* -------------------- TEMAS -------------------- */
+.theme-dark {
+  background: #333;
+  color: #eee;
+}
+
+.theme-light {
+  background: #fff;
+  color: #333;
+}
+
